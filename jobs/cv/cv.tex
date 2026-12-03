@@ -1,0 +1,61 @@
+% Base CV. /setup rebuilds this from your own CV. Never edit it for one role:
+% tailor-cv copies it into the role folder and changes the copy.
+% ATS rules: plain text everywhere (no \LaTeX logos, no icons, no columns), links also written out.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.7cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={YOUR NAME CV},pdfauthor={YOUR NAME},pdfsubject={Base CV}}
+\pdfgentounicode=1
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\titleformat{\section}{\needspace{4\baselineskip}\large\bfseries}{}{0pt}{}[\vspace{-0.6em}\rule{\linewidth}{0.4pt}]
+\titlespacing{\section}{0pt}{0.9em}{0.5em}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.15em,topsep=0.2em}
+
+% \cventry{Title}{Employer}{Location}{Dates}
+\newcommand{\cventry}[4]{\textbf{#1}, #2 \hfill #4\\\textit{#3}}
+% \cvskills{three skills this entry evidences}
+\newcommand{\cvskills}[1]{\par{\small\textit{Skills:} #1}\par}
+
+\begin{document}
+
+{\LARGE\bfseries YOUR NAME}\\[0.3em]
+City, Country \textbullet{} you@example.com \textbullet{}
+\href{https://linkedin.com/in/you}{linkedin.com/in/you} \textbullet{}
+\href{https://github.com/you}{github.com/you}
+
+\section{Profile}
+Two sentences: what you do, for how long, and the result you are proudest of, with a number.
+
+\section{Experience}
+\cventry{Job Title}{Employer}{City, Country}{Mon YYYY -- Present}
+\begin{itemize}
+  \item Verb first. What you built or changed, and the measurable result.
+  \item One sentence per bullet, ordered by impact.
+\end{itemize}
+\cvskills{Skill one, skill two, skill three}
+
+\medskip
+\cventry{Earlier Job Title}{Employer}{City, Country}{Mon YYYY -- Mon YYYY}
+\begin{itemize}
+  \item What you did, with a number or a named artefact.
+\end{itemize}
+\cvskills{Skill one, skill two, skill three}
+
+\section{Projects}
+\textbf{\href{https://github.com/you/project}{Project name}} (github.com/you/project): one line on what it
+does and who used it.
+
+\section{Education}
+\cventry{MSc Subject}{University}{City, Country}{YYYY -- YYYY}\\
+Result, thesis title if relevant.
+
+\section{Publications}
+Author list with your name in bold. \textit{Title}. Venue, Year.
+
+\end{document}

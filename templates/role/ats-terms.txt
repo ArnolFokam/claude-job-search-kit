@@ -1,0 +1,4 @@
+# Requirement terms from the posting body, one per line. Format: see jobs/cv/ats_score.py
+# python
+# pytorch|jax
+# =ml
